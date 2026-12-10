@@ -8,8 +8,8 @@ not writable (local runs).
 import os
 
 ENTRY = (
-    "Our Wi-Fi password is 'askdad'. Dad doesn't know it either, "
-    "but he'd rather die than admit it in front of guests."
+    "Typing our Wi-Fi password with the TV remote took 20 minutes. "
+    "It's 'easy123'."
 )
 
 
